@@ -7,7 +7,7 @@
   "heroTitle": "Gear built to move fast",
   "heroSub": "Cricket, skating and more, from our own SportXpress range.",
   "heroCta": "Shop now",
-  "accent": "#c9a032"
+  "accent": "#c9970d"
  },
  "contact": {
   "whatsapp": "918868952363",
@@ -34,6 +34,22 @@
  ],
  "products": [
   {
+   "id": "pndf6ci",
+   "name": "SS SKY Thunder Kashmir Willow Cricket Bat",
+   "cat": "cricket",
+   "price": 4500,
+   "mrp": 3690,
+   "desc": "Powerful Kashmir willow cricket bat with massive concave TON edges, balanced pickup, and a wide play area for aggressive stroke play.",
+   "options": [],
+   "images": [
+    "img/h2g1466p6lyo.jpg",
+    "img/qk4emq1eursa.jpg",
+    "img/h3br1snoapqo.jpg",
+    "img/qd06oz020v3q.jpg"
+   ],
+   "stock": true
+  },
+  {
    "id": "p1",
    "name": "SX Cricket Bat, Gold Edition",
    "cat": "cricket",
@@ -45,8 +61,8 @@
     "Long Handle"
    ],
    "images": [
-    "bat-front.jpg",
-    "bat-views.jpg"
+    "bat-views.jpg",
+    "bat-front.jpg"
    ],
    "stock": true
   },
@@ -54,8 +70,8 @@
    "id": "p2",
    "name": "SX Road Skates, Royal Blue",
    "cat": "skates",
-   "price": 3000,
-   "mrp": 3999,
+   "price": 7500,
+   "mrp": 7000,
    "desc": "Demo product. Edit this text, price and photos from the admin panel.",
    "options": [
     "UK 4",
